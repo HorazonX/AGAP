@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="polish.css" />
-    <title>Disaster</title>
+    <title>AGAP-Awareness, Guidance, Action, and Preparedness.</title>
   </head>
   <body>
     <header>
@@ -24,10 +24,12 @@
 
     <section id="HOME">
       <video autoplay muted loop playsinline>
-        <source src="assets/Agappolishbg(1).mp4" type="video/mp4">
+        <source src="assets/Agappolishbg(1).mp4" type="video/mp4" />
       </video>
       <div id="greetings">
-        <h1>Be Aware. <br /><span style="color: #f97316">Be Prepared</span></h1>
+        <h1>
+          Be Aware. <br /><span style="color: #f97316">Be Prepared.</span>
+        </h1>
         <p>
           Building safer and more resilient communities through disaster
           awareness, practical safety guides, and emergency preparedness.
@@ -51,12 +53,42 @@
             individuals and communities prepare for natural disasters and
             emergencies.
           </p>
-          <div>
-            <a href="">Learn more</a>
-            <a href="">Vision & Mission</a>
+
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <!-- FRONT: VISION -->
+              <div class="flip-card-front">
+                <span class="card-label">OUR PURPOSE</span>
+                <h1>VISION</h1>
+                <p>
+                  To build a disaster-resilient community where every individual
+                  is informed, prepared, and empowered to respond effectively to
+                  emergencies, creating a safer environment for present and
+                  future generations.
+                </p>
+                <span class="flip-hint">CLICK TO FLIP ↻</span>
+              </div>
+
+              <!-- BACK: MISSION -->
+              <div class="flip-card-back">
+                <span class="card-label">OUR COMMITMENT</span>
+                <h1>MISSION</h1>
+                <p>
+                  AGAP is committed to promoting disaster awareness, providing
+                  accessible safety information and practical preparedness
+                  guidelines, encouraging community participation, and
+                  empowering individuals and families to take appropriate action
+                  before, during, and after disasters.
+                </p>
+                <span class="flip-hint">CLICK TO RETURN ↻</span>
+              </div>
+            </div>
           </div>
         </div>
-        <img src="assets/pexels-denniz-futalan-339724-4455419.jpg" alt="Image" />
+        <img
+          src="assets/pexels-denniz-futalan-339724-4455419.jpg"
+          alt="Image"
+        />
       </div>
       <div id="data">
         <div class="cardsdata">
@@ -83,24 +115,162 @@
           <p id="b">learn to prepare, before, during and after disaster</p>
         </div>
       </div>
+
       <div id="cardsholder">
-        <div class="cards" style="background-image: url(assets/921921278_2241800630058801_4350131753725745359_n.jpg);">
-          <h2>Super <span>Typhoon</span></h2>
+        <!-- SUPER TYPHOON -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/921921278_2241800630058801_4350131753725745359_n.jpg&quot;);
+              "
+            >
+              <h2>Super <span>Typhoon</span></h2>
+            </div>
+            <div class="card-back">
+              <h2>Super Typhoon</h2>
+              <p>
+                A powerful tropical cyclone with very strong winds and heavy
+                rainfall.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Monitor official weather updates, prepare emergency supplies,
+                and follow evacuation instructions.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="cards" style="background-image: url(assets/921299978_1497241652381642_3088736200707158056_n.jpg);">
-          <h2>Earth<span>quake</span></h2>
+
+        <!-- EARTHQUAKE -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/921299978_1497241652381642_3088736200707158056_n.jpg&quot;);
+              "
+            >
+              <h2>Earth<span>quake</span></h2>
+            </div>
+            <div class="card-back">
+              <h2>Earthquake</h2>
+              <p>
+                The sudden shaking of the ground caused by movement beneath
+                Earth's surface.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Remember to Drop, Cover, and Hold On. Stay away from windows and
+                heavy objects.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="cards" style="background-image: url(assets/913838809_1625125419368240_9063858505302985423_n.jpg);">
-          <h2>Volcanic <span>Eruption</span></h2>
+
+        <!-- VOLCANIC ERUPTION -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/913838809_1625125419368240_9063858505302985423_n.jpg&quot;);
+              "
+            >
+              <h2>Volcanic <span>Eruption</span></h2>
+            </div>
+            <div class="card-back">
+              <h2>Volcanic Eruption</h2>
+              <p>
+                The release of lava, ash, gases, and other materials from a
+                volcano.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Follow PHIVOLCS alerts, avoid danger zones, and use a mask when
+                ashfall occurs.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="cards" style="background-image: url(assets/916812875_2538695256622197_6947341715920545206_n.jpg);">
-          <h2>Flood</h2>
+
+        <!-- FLOOD -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/916812875_2538695256622197_6947341715920545206_n.jpg&quot;);
+              "
+            >
+              <h2>Flood</h2>
+            </div>
+            <div class="card-back">
+              <h2>Flood</h2>
+              <p>
+                The overflow of water onto normally dry land, often caused by
+                heavy rainfall.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Move to higher ground when advised. Avoid walking or driving
+                through floodwater.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="cards" style="background-image: url(assets/918181336_1222418600348516_4668629335385023960_n.jpg);">
-          <h2>Land<span>slide</span></h2>
+
+        <!-- LANDSLIDE -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/918181336_1222418600348516_4668629335385023960_n.jpg&quot;);
+              "
+            >
+              <h2>Land<span>slide</span></h2>
+            </div>
+            <div class="card-back">
+              <h2>Landslide</h2>
+              <p>
+                The movement of rocks, soil, or debris down a slope, often after
+                prolonged rainfall.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Watch for ground cracks and unusual soil movement. Evacuate when
+                authorities advise.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="cards" style="background-image: url(assets/922950010_1505856301357597_7350035384021248359_n.jpg);">
-          <h2>Extreme <span>Heat</span></h2>
+
+        <!-- EXTREME HEAT -->
+        <div class="cards">
+          <div class="card-inner">
+            <div
+              class="card-front"
+              style="
+                background-image: url(&quot;assets/922950010_1505856301357597_7350035384021248359_n.jpg&quot;);
+              "
+            >
+              <h2>Extreme <span>Heat</span></h2>
+            </div>
+            <div class="card-back">
+              <h2>Extreme Heat</h2>
+              <p>
+                A period of unusually high temperatures that can affect health
+                and safety.
+              </p>
+              <h3>Safety Reminder</h3>
+              <p>
+                Stay hydrated, limit outdoor activities during peak heat, and
+                seek a cool place.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -119,42 +289,69 @@
             <h1>PAGASA</h1>
             <img src="assets/pagasa-logo.png" alt="PAGASA" />
           </div>
-          <p>Provides weather forecasts, typhoon updates, rainfall warnings, and other weather information.</p>
+          <p>
+            Provides weather forecasts, typhoon updates, rainfall warnings, and
+            other weather information.
+          </p>
         </a>
         <a href="https://www.phivolcs.dost.gov.ph/" class="org">
           <div class="motext">
             <h1>PHIVOLCS</h1>
-            <img src="assets/3840px-Philippine_Institute_of_Volcanology_and_Seismology_(PHIVOLCS).svg.png" alt="PHIVOLCS" />
+            <img
+              src="assets/3840px-Philippine_Institute_of_Volcanology_and_Seismology_(PHIVOLCS).svg.png"
+              alt="PHIVOLCS"
+            />
           </div>
-          <p>Monitors earthquakes, volcanic activity, and possible tsunamis in the Philippines.</p>
+          <p>
+            Monitors earthquakes, volcanic activity, and possible tsunamis in
+            the Philippines.
+          </p>
         </a>
         <a href="https://www.windy.com/" class="org">
           <div class="motext">
             <h1>WINDY</h1>
             <img src="assets/windy-com-logo.png" alt="WINDY" />
           </div>
-          <p>Provides interactive weather maps showing wind, rain, storms, and other weather conditions.</p>
+          <p>
+            Provides interactive weather maps showing wind, rain, storms, and
+            other weather conditions.
+          </p>
         </a>
         <a href="https://hazardhunter.georisk.gov.ph/" class="org">
           <div class="motext">
             <h1>HAZARDHUNTERPH</h1>
-            <img src="assets/HazardHunter_Banner_withTM.png" alt="HAZARDHUNTERPH" />
+            <img
+              src="assets/HazardHunter_Banner_withTM.png"
+              alt="HAZARDHUNTERPH"
+            />
           </div>
-          <p>Helps identify possible natural hazards in specific locations, such as floods, landslides, and earthquakes.</p>
+          <p>
+            Helps identify possible natural hazards in specific locations, such
+            as floods, landslides, and earthquakes.
+          </p>
         </a>
         <a href="https://ndrrmc.gov.ph/" class="org">
           <div class="motext">
             <h1>NDRRMC</h1>
-            <img src="assets/National_Disaster_Risk_Reduction_and_Management_Council_(NDRRMC).svg.webp" alt="NDRRMC" />
+            <img
+              src="assets/National_Disaster_Risk_Reduction_and_Management_Council_(NDRRMC).svg.webp"
+              alt="NDRRMC"
+            />
           </div>
-          <p>Coordinates disaster preparedness, response, and emergency management nationwide.</p>
+          <p>
+            Coordinates disaster preparedness, response, and emergency
+            management nationwide.
+          </p>
         </a>
         <a href="https://www.panahon.gov.ph/" class="org">
           <div class="motext">
             <h1>PANAHON</h1>
             <img src="assets/logo-pagasa.png" alt="PANAHON" />
           </div>
-          <p>Provides weather information, forecasts, and updates to help people prepare for changing weather conditions.</p>
+          <p>
+            Provides weather information, forecasts, and updates to help people
+            prepare for changing weather conditions.
+          </p>
         </a>
       </div>
     </section>
@@ -181,9 +378,37 @@
         <p>DILG Website</p>
       </div>
     </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll(
+          "#HOME #greetings, #ABOUTUS #content, #ABOUTUS .cardsdata, #GUIDES .cards, #MONITOR .org, #CONTACTS #our, #CONTACTS #emergency",
+        );
+
+        elements.forEach((element, index) => {
+          element.classList.add("agap-reveal");
+          element.style.transitionDelay = `${(index % 4) * 0.12}s`;
+        });
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("agap-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.12,
+          },
+        );
+
+        elements.forEach((element) => observer.observe(element));
+      });
+    </script>
   </body>
 </html>
-
 
 <!-- https://www.pexels.com/photo/happy-ethnic-children-carrying-fluffy-dog-on-street-4455419/ -->
 <!-- https://en.wikipedia.org/wiki/Typhoon_Haiyan -->
